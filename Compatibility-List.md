@@ -4,3 +4,4 @@ Here is a running list of mods that openmw-nif-cleaner is known to break. If you
 
 * Better Clothes
 * Uvirith's Legacy
+* Wyrmhaven
